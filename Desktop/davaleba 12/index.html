@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="main.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    </head>
+    <body>
+        <div class="frame">
+            <div class="corner top-left"></div>
+            <div class="corner top-right"></div>
+            <div class="corner bottom-left"></div>
+            <div class="corner bottom-right"></div>
+
+        <div class="wrapper">
+        <div class="card">
+            
+        <h3>  <i class="fa-solid fa-sun"></i>abc solutions</h3>
+        <br> <br>
+        <h1>Service Request form</h1>
+       <form action="">
+        <h4>Customer information:</h4>
+        <div class="row">
+        <div class="field">
+        <label>Customer name:</label>
+        <input id="name" type="text" name="name">
+        </div>
+        <div class="field">
+        <label>Home address:</label>
+        <input type="text"  id="age"  type="number" name="age">
+        </div>
+        </div>
+        <div class="row">
+        <div class="field">
+        <label>Contact number:</label>
+        <input type="tel" name="con number">
+        </div>
+        <div class="field">
+        <label>Email address:</label>
+        <input type="email" name="email">
+        </div>
+        </div>
+        <h4>Service Request Retails:</h4>
+        <p>requested:</p>
+        <div class="radio-group">
+        <input type="radio" name="request"> 
+        <label>repair</label>
+        
+        <input type="radio" name="request">
+        <label>maintenance</label>
+
+        <input type="radio" name="request">
+        <label>installation</label>
+
+        <input type="radio" name="request">
+        <label>other</label>
+        </div>
+        <label> description of service requested:</label>
+        <input type="text" name="descr">
+        <div class="field">
+        <label>Date and Time requested:</label>
+        <input type="date" name="date">
+        </div>
+        <label for="skills">skills:</label> 
+            <select name="skills" id="skills">
+                <option value="0">უნარები</option>
+                <option value="communicative" >კომუნიკაბელური </option>
+                <option value="Adaptability">ადაპტაცია</option>
+                <option value="Resilience">გამძლეობა</option>
+            </select>
+            <h4>Approval:</h4>
+            <br> 
+         <input type="text" placeholder="applicant name">
+         <label>Request Submission Date: </label>
+         <input type="date" >
+         <br>
+         <h4>Service Pesronnel:</h4>
+         <label>Completed By:</label>
+         <input type="text" name="Comp">
+         <input type="date">
+         <label>Approved By:</label>
+         <input type="text" name="Appr">
+         <input type="date">
+                
+       </form>
+        </div>
+       </div>
+        </div>
+    </body>
+</html>

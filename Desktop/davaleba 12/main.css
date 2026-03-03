@@ -1,0 +1,78 @@
+*{margin: 0;
+padding: 0;}
+body{margin: 0%;
+    background-color: rgb(42, 45, 194);
+    font-family: arial; 
+
+}
+.wrapper{
+display: flex;
+justify-content: center;
+padding: 80px;
+position: relative;
+}
+.card{
+    background-color: white;
+    width: 750px;
+    padding: 40px;
+    border-radius: 10px;
+}
+.row{display: flex;
+    gap: 30px;
+    color: rgb(0, 0, 0);
+}
+.field{
+    margin: 15px;
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+}
+.frame{background-color: aliceblue;
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+
+}
+.radio-group{
+    margin-bottom:15px ;
+    display: flex;
+    gap: 20px;
+    
+}
+
+h4{color: rgb(5, 5, 187);
+font-weight: bold;}
+h3{text-align: center;}
+h1{text-align: center;}
+input{
+    padding: 8px 16px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid;
+}
+.corner{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    border-radius: 50px;
+    background-color: blue;
+}
+.top-left {
+    top: -150px;
+    left: -150px;
+}
+
+.top-right {
+    top: -150x;
+    right: -150px;
+}
+
+.bottom-left {
+    bottom: -150px;
+    left: -150px;
+}
+
+.bottom-right {
+    bottom: -150px;
+    right: -150px;
+}
